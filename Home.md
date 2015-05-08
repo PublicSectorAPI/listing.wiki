@@ -51,6 +51,7 @@ Higher education
 of open data
 * [RSS](http://rss.data.ac.uk): News feeds from UK academic websites
 * [REF2014](http://ref2014.data.ac.uk): Linked data and SPARQL endpoint derived from UK REF 2014 results
+* [ROAR](http://roar.eprints.org/): List of Institutional Repositories (international)
 
 
 Housing
