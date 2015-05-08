@@ -43,6 +43,15 @@ Government efficiency, transparency and accountability
 Government spending
 
 Higher education
+* [Institutional Open Data](http://hub.data.ac.uk): Search and download aggregated open data about UK University's open data services
+* [Learning Providers](http://learning-provider.data.ac.uk): Linked Open Data about UK Universities
+* [Facilities and Equipment](http://equipment.data.ac.uk): Search and download aggregated open data about UK University's facilities and equpment
+* [CPV2008](http://cpv.data.ac.uk): European Common Procurement Vocabulary Linked Open Data
+* [Academic Sessions](http://academic-session.data.ac.uk): Linked Open Data about academic sessions for the UK
+of open data
+* [RSS](http://rss.data.ac.uk): News feeds from UK academic websites
+* [REF2014](http://ref2014.data.ac.uk): Linked data and SPARQL endpoint derived from UK REF 2014 results
+
 
 Housing
 
