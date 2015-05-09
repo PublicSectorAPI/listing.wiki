@@ -33,6 +33,7 @@ Europe
 Financial services
 
 Food and farming
+* [Food Hygiene Rating Scheme (FHRS)](http://ratings.food.gov.uk/open-data/en-GB): Data on the food hygiene ratings of establishments in the UK.  Full API.
 
 Foreign affairs
 
@@ -45,7 +46,7 @@ Government spending
 Higher education
 * [Institutional Open Data](http://hub.data.ac.uk): Search and download aggregated open data about UK University's open data services
 * [Learning Providers](http://learning-provider.data.ac.uk): Linked Open Data about UK Universities
-* [Facilities and Equipment](http://equipment.data.ac.uk): Search and download aggregated open data about UK University's facilities and equpment
+* [Facilities and Equipment](http://equipment.data.ac.uk): Search and download aggregated open data about UK University's facilities and equipment
 * [CPV2008](http://cpv.data.ac.uk): European Common Procurement Vocabulary Linked Open Data
 * [Academic Sessions](http://academic-session.data.ac.uk): Linked Open Data about academic sessions for the UK
 of open data
