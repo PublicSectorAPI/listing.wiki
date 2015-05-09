@@ -26,7 +26,7 @@ Energy
 Environment
 * [Flood alerts](http://www.shoothill.com/environment-agency-liveapi/flood-warnings/)
 * [Inland river levels; tidal river levels; river flow levels; groundwater levels; three day flood forecast](http://www.shoothill.com/environment-agency-liveapi/environmental-data-api/)
-* [River gauges](http://www.gaugemap.co.uk/): Resource providing access to embeddable information on river gauges nationally, and a Twitter feed of data for each gauge - though possibly not an API in the strict sense?.
+* [River gauges](http://www.gaugemap.co.uk/): Resource providing access to embeddable information on river gauges nationally, and a Twitter feed of data for each gauge - though possibly not an API in the strict sense?
 
 Equality, rights and citizenship
 
