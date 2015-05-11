@@ -64,6 +64,7 @@ International aid and development
 Law and the justice system
 
 Local government
+* [LG Inform Plus](http://api.esd.org.uk/): Values and associated metadata for thousands of public sector [metric types](http://id.esd.org.uk/list/metricTypes), maintained by the Local Government Association.
 
 Media and communications
 
