@@ -42,6 +42,7 @@ Foreign affairs
 Further education and skills
 
 Government efficiency, transparency and accountability
+* [Linked Data API for Parliament UK](http://lda.data.parliament.uk/): Some useful data on MP's activity in Parliament.
 
 Government spending
 
