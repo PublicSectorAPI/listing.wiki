@@ -78,6 +78,7 @@ Northern Ireland
 Pensions and ageing society
 
 Planning and building
+* Planning and building - Activity on GOV.UK https://www.gov.uk/government/topics/planning-and-building.atom 
 * Planning Resource 2013 News RSS Feed http://www.planningresource.co.uk/rss/news
 
 
