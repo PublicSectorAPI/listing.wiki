@@ -65,6 +65,7 @@ International aid and development
 Law and the justice system
 
 Local government
+* DPA Deferred Payment Agreement (DPA) Eligibility Checker Calculator [Link to Storify about DPA tool](https://storify.com/CommunitiesUK/localdigital-adult-social-care-showcase-and-discov?awesm=sfy.co_f0iGe&utm_content=storify-pingback&utm_campaign=&utm_medium=sfy.co-twitter&utm_source=t.co) - API to follow soon
 * [LG Inform Plus](http://api.esd.org.uk/): Values and associated metadata for thousands of public sector [metric types](http://id.esd.org.uk/list/metricTypes), maintained by the Local Government Association.
 
 Media and communications
