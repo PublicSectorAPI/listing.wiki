@@ -20,29 +20,47 @@ Crime and policing
 * - Force related
 
     Forces https://data.police.uk/docs/method/forces/
+
     Specific force https://data.police.uk/docs/method/force/
+
     Force senior officers https://data.police.uk/docs/method/senior-officers/
+
 
 * - Crime related
 
     Street level crimes https://data.police.uk/docs/method/crime-street/
+
     Street level availability https://data.police.uk/docs/method/crimes-street-dates/
+
     Street level outcomes https://data.police.uk/docs/method/outcomes-at-location/
+
     Crimes at location https://data.police.uk/docs/method/crimes-at-location/
+
     Crimes with no location https://data.police.uk/docs/method/crimes-no-location/
+
     Crime categories https://data.police.uk/docs/method/crime-categories/
+
     Last updated https://data.police.uk/docs/method/crime-last-updated/
+
     Outcomes for a specific crime https://data.police.uk/docs/method/outcomes-for-crime/
+
 
 * - Neighbourhood related
 
     Neighbourhoods https://data.police.uk/docs/method/neighbourhoods/
+
     Specific neighbourhood https://data.police.uk/docs/method/neighbourhood/
+
     Neighbourhood boundary https://data.police.uk/docs/method/neighbourhood-boundary/
+
     Neighbourhood team https://data.police.uk/docs/method/neighbourhood-team/
+
     Neighbourhood events https://data.police.uk/docs/method/neighbourhood-events/
+
     Neighbourhood priorities https://data.police.uk/docs/method/neighbourhood-priorities/
+
     Locate neighbourhood https://data.police.uk/docs/method/neighbourhood-locate/
+
 
 
 Defence and armed forces
