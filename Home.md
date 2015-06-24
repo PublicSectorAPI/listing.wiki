@@ -6,7 +6,7 @@ Borders and immigration
 
 Business and enterprise
 
-* Companies House 
+* Companies House [API](https://developer.companieshouse.gov.uk/api/docs/), [developer forum](http://forum.aws.chdev.org/), [service](https://beta.companieshouse.gov.uk/)
 
 Children and young people
 * [Edubase](http://gov.tso.co.uk/education/api): The Department for Education's register of educational establishments in England and Wales.
